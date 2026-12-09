@@ -16,7 +16,7 @@ namespace Soenneker.Upstash.OpenApiClient.Models
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>Whether to copy existing credit card information to team or not</summary>
         public bool? CopyCc { get; set; }
-        /// <summary>Name of the new team</summary>
+        /// <summary>Name of the new team. It must be 2 to 50 characters, start and end with a letter or digit, and contain only letters, digits, spaces and `_ - . , ! :`. Other names are refused with 400.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? TeamName { get; set; }
