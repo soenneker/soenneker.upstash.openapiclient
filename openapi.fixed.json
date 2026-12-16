@@ -3414,8 +3414,8 @@
           "total_monthly_script_requests": {
             "type": "integer",
             "description": "Deprecated, always 0. Use daily_script_commands from the Prometheus integration",
-            "example": 0,
-            "deprecated": true
+            "deprecated": true,
+            "example": 0
           },
           "queue_optimized": {
             "type": "boolean",
