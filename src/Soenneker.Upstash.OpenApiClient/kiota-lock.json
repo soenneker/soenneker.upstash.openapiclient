@@ -2,7 +2,7 @@
   "descriptionHash": "F49FBF22813126066E983C75277C5120FB651E7628FD705D768C79B232E37DC8F66C6B28511BEBEC72CC5BD5F6719A3B7F3DBFFA2074CE4631C096A415486A43",
   "descriptionLocation": "../../openapi.fixed.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.39.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "UpstashOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.Upstash.OpenApiClient",
